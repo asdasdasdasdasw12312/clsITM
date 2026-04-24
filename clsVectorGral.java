@@ -1,69 +1,80 @@
 public class clsVectorGral {
 
+    static clsGenerales cls = new clsGenerales(); // Para pedir datos al usuario
+
     // ---------------------------
     // Métodos para llenar vectores de enteros
     // ---------------------------
 
-    public void LlenarEnteros(int[] vect) {
+    public int[] LlenarEnteros(int[] vect) {
         for (int i = 0; i < vect.length; i++) {
-            vect[i] = i + 1;
+            vect[i] = cls.leerEntero("Ingrese el entero #" + (i + 1));
         }
+        return vect;
     }
 
-    public void LlenarEnterosPos(int[] vect) {
+    public int[] LlenarEnterosPos(int[] vect) {
         for (int i = 0; i < vect.length; i++) {
-            vect[i] = i + 1;
+            vect[i] = cls.leerEnteroPos("Ingrese el entero positivo #" + (i + 1));
         }
+        return vect;
     }
 
-    public void LlenarEnterosPosMy0(int[] vect) {
+    public int[] LlenarEnterosPosMy0(int[] vect) {
         for (int i = 0; i < vect.length; i++) {
-            vect[i] = i;
+            vect[i] = cls.leerEnteroPosMy0("Ingrese el entero mayor a 0 #" + (i + 1));
         }
+        return vect;
     }
 
-    public void LlenarEnterosNeg(int[] vect) {
+    public int[] LlenarEnterosNeg(int[] vect) {
         for (int i = 0; i < vect.length; i++) {
-            vect[i] = -(i + 1);
+            vect[i] = cls.leerEnteroNeg("Ingrese el entero negativo #" + (i + 1));
         }
+        return vect;
     }
 
     // ---------------------------
     // Métodos para llenar vectores de reales
     // ---------------------------
 
-    public void LlenarReales(double[] vect) {
+    public double[] LlenarReales(double[] vect) {
         for (int i = 0; i < vect.length; i++) {
-            vect[i] = i + 1.0;
+            vect[i] = cls.leerReal_f("Ingrese el número real #" + (i + 1));
         }
+        return vect;
     }
 
-    public void LlenarRealesPos(double[] vect) {
+    public double[] LlenarRealesPos(double[] vect) {
         for (int i = 0; i < vect.length; i++) {
-            vect[i] = i + 1.0;
+            vect[i] = cls.leerRealPos_f("Ingrese el número real positivo #" + (i + 1));
         }
+        return vect;
     }
 
-    public void LlenarRealesPosMy0(double[] vect) {
+    public double[] LlenarRealesPosMy0(double[] vect) {
         for (int i = 0; i < vect.length; i++) {
-            vect[i] = i * 1.0;
+            vect[i] = cls.leerRealPosMy0_f("Ingrese el número real mayor a 0 #" + (i + 1));
         }
+        return vect;
     }
 
-    public void LlenarRealesNegativos(double[] vect) {
+    public double[] LlenarRealesNegativos(double[] vect) {
         for (int i = 0; i < vect.length; i++) {
-            vect[i] = -(i + 1.0);
+            vect[i] = cls.leerRealNeg_f("Ingrese el número real negativo #" + (i + 1));
         }
+        return vect;
     }
 
     // ---------------------------
     // Métodos para llenar vectores de cadenas
     // ---------------------------
 
-    public void LlenarCadena(String[] vect) {
+    public String[] LlenarCadena(String[] vect) {
         for (int i = 0; i < vect.length; i++) {
-            vect[i] = "T" + (i + 1);
+            vect[i] = cls.leerCadena2("Ingrese la cadena #" + (i + 1));
         }
+        return vect;
     }
 
     // ---------------------------
@@ -72,19 +83,19 @@ public class clsVectorGral {
 
     public void mostrarEnteros(int[] vect) {
         for (int i = 0; i < vect.length; i++) {
-            System.out.println(vect[i]);
+            System.out.println("Pos " + i + ": " + vect[i]);
         }
     }
 
     public void mostrarReales(double[] vect) {
         for (int i = 0; i < vect.length; i++) {
-            System.out.println(vect[i]);
+            System.out.println("Pos " + i + ": " + vect[i]);
         }
     }
 
     public void mostrarCadena(String[] vect) {
         for (int i = 0; i < vect.length; i++) {
-            System.out.println(vect[i]);
+            System.out.println("Pos " + i + ": " + vect[i]);
         }
     }
 
